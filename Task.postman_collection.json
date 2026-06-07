@@ -1,0 +1,119 @@
+{
+  "info": {
+    "_postman_id": "229dfcde-a51b-46d9-b98e-ec5d64b0a703",
+    "name": "Task",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48429463",
+    "_collection_link": "https://go.postman.co/collection/48429463-229dfcde-a51b-46d9-b98e-ec5d64b0a703?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Create Coupons",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"code\": \"SAVE200\",\n  \"discountType\": \"FLAT\",\n  \"discountValue\": 100,\n  \"minCartValue\": 500\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/coupons",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "coupons"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get All coupns",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "http://localhost:3000/coupons",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "coupons"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Apply Counpons",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"code\": \"SAVE100\",\n  \"cartValue\": 800\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/coupons/apply",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "coupons",
+            "apply"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Disable Coupons",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "http://localhost:3000/coupons/SAVE100/disable",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "coupons",
+            "SAVE100",
+            "disable"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
